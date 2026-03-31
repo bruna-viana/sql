@@ -208,6 +208,11 @@ Link if you encounter a paywall: https://archive.is/srKHV or https://web.archive
 Consider, for example, concepts of fariness, inequality, social structures, marginalization, intersection of technology and society, etc.
 
 
-```
-Your thoughts...
-```
+It is interesting to reflect on how databases and data systems are not neutral tools, but often carry embedded value systems that influence fairness, inclusion, and social structure. One example relies on databases that require users to specify their gender. In professional contexts, such as job application systems, gender data can contribute to biased outcomes. Research has shown that when men and women submit identical CVs, men are often more likely to be prioritized for interviews or positions, reflecting implicit social biases. Furthermore, individuals who identify as non-binary or outside traditional male or female categories may be marginalized simply because their identities do not fit into the predefined options allowed by the system. This shows that technical design choices such as which categories are included can have social consequences. 
+
+Another example relates to identity databases that record parent information, as highlighted in Pakistan’s national ID system. Many systems assume that every individual has both a father and a mother who are part of a standard family structure. People without a father figure, from single-parent households, or whose parents are not in heterosexual or legally recognized unions often suffer discrimination and face difficulties when performing legal obligations or any activity that requires showing their ID. This demonstrates how technical requirements embedded in databases can marginalize people whose lives do not conform to their expected traditional social norms.
+
+Social media platforms also have embedded value systems. Because algorithms recommend content based on users’ behavior, preferences, and ideas, this personalization tends to create “filter bubbles,” where individuals are increasingly exposed to content that just confirms their existing beliefs and worldview. This can limit access to diverse perspectives, reaffirm opinions, and reinforce social segregation. The design of these algorithms reflects assumptions about what content is most relevant and because of that, often prioritizes popularity over inclusivity or balanced representation.
+
+This is an important discussion because if we do not reflect on it, we may assume that these systems are neutral and do not require any change. As discussions about discrimination, social structures, and inequality become more prominent, it is crucial to also question how data is modeled, categorized, and defined. 
+
