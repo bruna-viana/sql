@@ -58,6 +58,7 @@ The store wants to keep customer addresses. Propose two architectures for the CU
 ```
 Your answer...
 ```
+An architecture of a CUSTOMER_ADDRESS table that retains changes is classified as a Type 2 Slowly Changing Dimension (SCD). In this approach, original records are preserved, and any changes result in the creation of a new record rather than modifying the existing one. In contrast, an architecture that overwrites existing data is classified as a Type 1 SCD, where new information replaces the old data, and no history is maintained.
 
 ***
 
@@ -193,3 +194,8 @@ Consider, for example, concepts of labour, bias, LLM proliferation, moderating c
 ```
 Your thoughts...
 ```
+One of the central ethical issues discussed in the article is the bias in the creation of datasets. Because datasets are built and labeled by humans, the way machine learning models interpret and analyze information is shaped by human decisions and perspectives. For example, in the case of ImageNet discussed in the article, humans were responsible for selecting and labeling images. To ensure quality control, the dataset creators had to implement mechanisms such as embedding known images to verify whether workers were paying attention rather than randomly selecting answers to receive payment. 
+
+Another important ethical issue raised in the article is hidden labor and exploitation. Although datasets like ImageNet contain millions of labeled images, the vast number of workers who contributed to this effort are largely uncredited. Recognition is typically given to the researchers and institutions that organized the project, rather than to the individuals who performed the labor-intensive task of labeling data. Additionally, the article points out that even students involved in such projects were paid relatively low wages, which can be considered insufficient given the scale and repetitive nature of the work. To accelerate the process, platforms such as Amazon Mechanical Turk were used. However, this exemplifies further ethical concerns, as these platforms often lack strong labor protections, fair wages, and regulatory oversight. 
+
+The article also raises concerns about data provenance, consent, and ownership. Many of the images used in datasets like ImageNet were obtained from the internet without explicit permission from their creators. While this may seem relatively harmless in the context of publicly available images, it becomes more problematic when considering broader applications of machine learning. The absence of clear consent and proper attribution raises questions about who owns the data and who has the right to use it. The lack of regulation around data collection and usage can lead to significant ethical risks, including privacy violations and misuse of personal data.
